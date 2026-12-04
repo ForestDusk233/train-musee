@@ -1,6 +1,7 @@
 # 仓库只发布 README 和网站必备文件(release/ 与部署工作流);源码、素材和工作文件留在本地
 /*
 !/README.md
+!/README.zh-CN.md
 !/.gitignore
 !/release/
 !/.github/
